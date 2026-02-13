@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Upwork Proposal Tracker",
+  "version": "1.0.0",
+  "description": "Intercepts internal Upwork GraphQL calls.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://*.upwork.com/*", "http://localhost:3001/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.upwork.com/*"],
+      "js": ["inject.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://*.upwork.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "world": "ISOLATED"
+    }
+  ]
+}

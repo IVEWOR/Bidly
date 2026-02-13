@@ -1,0 +1,101 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Job {
+  id                      String     @id
+  title                   String
+  description             String?    @db.Text
+  url                     String?
+  type                    String?
+  
+  budget                  Decimal?   @db.Decimal(10, 2)
+  hourlyMin               Decimal?   @db.Decimal(10, 2)
+  hourlyMax               Decimal?   @db.Decimal(10, 2)
+  
+  duration                String?
+  workload                String?
+  jobHires                Int        @default(0) 
+  
+  clientCompanyId         String?
+  clientCountry           String?
+  clientRating            Decimal?   @db.Decimal(3, 2)
+  clientTotalSpent        Decimal?   @db.Decimal(12, 2)
+  clientTotalHires        Int?
+  clientTotalJobsPosted   Int?
+  clientActiveJobs        Int?
+  clientOpenJobs          Int?
+  clientAvgHourlyRatePaid Decimal?   @db.Decimal(10, 2)
+  clientIndustry          String?
+  clientMemberSince       DateTime?
+  
+  proposals               Proposal[]
+  postedAt                DateTime?
+  createdAt               DateTime   @default(now())
+  updatedAt               DateTime   @updatedAt
+}
+
+model Proposal {
+  id                 String     @id 
+  jobId              String
+  job                Job        @relation(fields: [jobId], references: [id])
+  
+  coverLetter        String?    @db.Text
+  bidAmount          Decimal?   @db.Decimal(10, 2)
+  connectsUsed       Int        @default(0) 
+  status             String     
+  manualOutcome      String?    // NEW: User-defined status override
+  
+  isViewed           Boolean    @default(false)
+  viewedAt           DateTime?
+  isReplied          Boolean    @default(false)
+
+  // -------- NLP INTELLIGENCE --------
+  wordCount          Int?
+  sentenceCount      Int?
+  avgSentenceLength  Float?
+  readabilityScore   Float?     // Flesch-like score
+  hookScore          Float?     // Strength of first 2 lines
+  personalizationScore Float?   // Mentions client/job keywords?
+  technicalDensity   Float?     // % technical terms
+  confidenceScore    Float?     // Based on assertive language
+  spamScore          Float?     // Too generic detection
+
+  predictedOpenScore Float?     // ML-lite heuristic
+  predictedHireScore Float?
+  
+  appliedProfile     String?
+  profileHighlights  String[]
+  
+  compTotal          Int?
+  compUnopened       Int?
+  compOpened         Int?
+  compShortlisted    Int?
+  compMessaged       Int?
+  
+  avgApplicantEarned Decimal?   @db.Decimal(12, 2)
+  avgApplicantJobs   Decimal?   @db.Decimal(10, 2)
+  avgApplicantJss    Decimal?   @db.Decimal(5, 4)
+  
+  avgBidAll          Decimal?   @db.Decimal(10, 2)
+  avgBidMessaged     Decimal?   @db.Decimal(10, 2)
+  avgBidTopRated     Decimal?   @db.Decimal(10, 2)
+  
+  snapshots          ProposalSnapshot[]
+  
+  submittedAt        DateTime   @default(now())
+  lastSyncedAt       DateTime   @default(now())
+}
+
+model ProposalSnapshot {
+  id         String   @id @default(uuid())
+  proposalId String
+  proposal   Proposal @relation(fields: [proposalId], references: [id])
+  status     String
+  isViewed   Boolean
+  recordedAt DateTime @default(now())
+}

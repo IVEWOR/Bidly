@@ -1,0 +1,2707 @@
+{
+  "layout": "default",
+  "data": [
+    {}
+  ],
+  "fetch": {
+    "0": {},
+    "NuxtLayoutUser:0": {
+      "cachedTopNavHtml": "",
+      "isTopNavBundleLoaded": false,
+      "unsubscribeActivePaneId": null,
+      "unsubscribeIsSidebarOpen": null,
+      "unsubscribeNavSwitch": null
+    },
+    "ProposalDetailsPageAir3:0": {
+      "mq": {}
+    }
+  },
+  "error": null,
+  "state": {
+    "job-details-store-module": {
+      "errors": [],
+      "tasksRunning": 0,
+      "title": "Sample title",
+      "details": null,
+      "summary": null
+    },
+    "decline": {
+      "errors": [],
+      "tasksRunning": 0,
+      "error": false,
+      "reasons": [],
+      "fatalErrors": [],
+      "suggestions": {},
+      "invitationUid": null,
+      "jobUid": null,
+      "isReferral": false,
+      "declineOnly": false
+    },
+    "more-connects-needed": {
+      "errors": [],
+      "tasksRunning": 0,
+      "insufficientConnectWarningIgnored": true,
+      "targetUrl": "",
+      "isJobSaved": false
+    },
+    "unblock-client": {
+      "errors": [],
+      "tasksRunning": 0,
+      "isClientBlocked": null,
+      "wasClientBlocked": null
+    },
+    "withdraw-proposal-modal": {
+      "message": "",
+      "selectedReason": null,
+      "otherReasonExplained": "",
+      "blockClient": false,
+      "proposalUid": "2022320971109662721",
+      "reasons": [
+        [
+          "141",
+          "Applied by mistake",
+          null
+        ],
+        [
+          "142",
+          "Rate too low",
+          null
+        ],
+        [
+          "143",
+          "Scheduling conflict with client",
+          null
+        ],
+        [
+          "144",
+          "Unresponsive client",
+          null
+        ],
+        [
+          "145",
+          "Inappropriate client behavior",
+          null
+        ],
+        [
+          "146",
+          "Other",
+          "API_REAS_REJECT_OTHER"
+        ]
+      ]
+    },
+    "app-flags": {
+      "errors": [],
+      "tasksRunning": 0,
+      "flags": {},
+      "loaded": {
+        "#": true,
+        "proposal_details": true
+      },
+      "promises": {
+        "#": null,
+        "proposal_details": null
+      },
+      "experiments": {
+        "trtn-5452proposalinsights": "Control",
+        "paid_idv_qt": null,
+        "fjp_automagical_invite": "Control"
+      },
+      "isEACLoaded": false,
+      "isExclusiveAgencyContractor": null
+    },
+    "app-smf": {},
+    "boost-proposal": {
+      "errors": [],
+      "tasksRunning": 0,
+      "lastBoostInteractedValue": 0,
+      "boostBidAmount": 0,
+      "currentBidAmount": 0,
+      "lastBidAmount": 0,
+      "isBoostAmountInvalid": true,
+      "isBoostInteracted": false,
+      "boostReminderPromiseResolve": null,
+      "auctionExpiredPromiseResolve": null,
+      "auctionExpiredPromiseReject": null,
+      "connectsChargeAmount": 0,
+      "isBoostConfirmed": false,
+      "bidsList": [],
+      "suggestedBid": {},
+      "isBidsListLoading": true,
+      "isSuggestedBidListLoading": true
+    },
+    "community": {},
+    "lists": {
+      "errors": [],
+      "tasksRunning": 0,
+      "activeListsPreLoaded": false,
+      "activeListsLoadInProgressPromise": null,
+      "initialTeamsLoaded": false,
+      "initialTeamAndContractorSelected": false,
+      "loaded": false,
+      "team": null,
+      "teamsPromise": null,
+      "teamsLoading": false,
+      "teamsError": false,
+      "contractor": null,
+      "teams": null,
+      "freelancer": null,
+      "activeList": {},
+      "activeLoading": false,
+      "activeError": false,
+      "activeOffsetMap": null,
+      "activePage": 1,
+      "offersList": {},
+      "offersLoading": false,
+      "offersError": false,
+      "offersOffsetMap": null,
+      "offersPage": 1,
+      "submittedList": {},
+      "submittedLoading": false,
+      "submittedError": false,
+      "submittedOffsetMap": null,
+      "submittedPage": 1,
+      "invitationsList": {},
+      "invitationsLoading": false,
+      "invitationsError": false,
+      "invitationsOffsetMap": null,
+      "invitationsPage": 1,
+      "autoInvitationsList": {},
+      "autoInvitationsLoading": false,
+      "autoInvitationsError": false,
+      "autoInvitationsPage": 1,
+      "archivedInterviewsList": {},
+      "archivedInterviewsLoading": false,
+      "archivedInterviewsError": false,
+      "archivedInterviewsOffsetMap": null,
+      "archivedInterviewsPage": 1,
+      "archivedList": {},
+      "archivedLoading": false,
+      "archivedError": false,
+      "archivedOffsetMap": null,
+      "archivedPage": 1,
+      "proposedContractsList": {},
+      "proposedContractsLoading": false,
+      "proposedContractsError": false,
+      "proposedContractsOffsetMap": null,
+      "proposedContractsPage": 1,
+      "pricingInfoCache": {},
+      "clientInfoCache": {}
+    },
+    "referrals": {
+      "errors": [],
+      "tasksRunning": 0,
+      "sent": {
+        "list": {},
+        "loading": false,
+        "loaded": false,
+        "error": false,
+        "offsetMap": null,
+        "page": 1
+      },
+      "received": {
+        "list": {},
+        "loading": false,
+        "loaded": false,
+        "error": false,
+        "offsetMap": null,
+        "page": 1
+      }
+    },
+    "interview": {
+      "errors": [],
+      "tasksRunning": 0,
+      "disintermediationModalVisible": false,
+      "error": false,
+      "fatalErrors": [],
+      "interviewDetailsPromises": null,
+      "loaded": null,
+      "prefetchedJobInfoCache": {},
+      "prefetchedJobInfo": null,
+      "interviewDetails": null,
+      "interviewContext": null,
+      "legacyData": null,
+      "interviewDetailsResponseCache": {},
+      "specializedProfiles": [],
+      "occupationSelected": {
+        "occupationUID": "general",
+        "prefLabel": "General Profile"
+      },
+      "defaultBid": 0,
+      "estimatedDuration": null,
+      "teams": [],
+      "freelancer": null,
+      "teamSelected": null,
+      "coverLetter": "",
+      "questions": [],
+      "attachments": {},
+      "savedProposalUid": null,
+      "interviewBenefitsSmfUid": null,
+      "tags": [],
+      "customFields": [],
+      "isAgencyPlanAndPreferencesLoaded": false,
+      "isAgencyWithUpsellFeature": false,
+      "autoInvitation": null
+    },
+    "incentivized-scam-education": {
+      "errors": [],
+      "tasksRunning": 0,
+      "isRewardCredited": null,
+      "isEligible": false,
+      "isRewardClaimed": false,
+      "isModalVisible": false
+    },
+    "job-apply": {
+      "debug": false,
+      "newbieBoostModalUid": null,
+      "disintermediationModalVisible": false,
+      "freeConnectsReceived": true,
+      "freeConnectsLoaded": false,
+      "ciphertext": null,
+      "connects": null,
+      "applyAs": {
+        "contractorUid": null,
+        "teamUid": null
+      },
+      "selectedTeam": null,
+      "selectedContractor": null,
+      "selectedContractorStaffRecord": null,
+      "specializedProfiles": {},
+      "specializedProfilesSettings": {},
+      "selectedProfiles": {},
+      "teams": null,
+      "teamsSource": null,
+      "freelancer": null,
+      "isTeamsAndFreelancerLoaded": false,
+      "tasksRunning": 0,
+      "errors": [],
+      "saveProposalErrors": [],
+      "successMessages": [],
+      "connectsSummaryCache": {},
+      "jobDetails": null,
+      "openingsCache": {},
+      "originalOpening": null,
+      "rateCache": {},
+      "coverLetter": "",
+      "questions": [],
+      "attachments": {},
+      "estimatedDuration": null,
+      "milestones": [],
+      "qualificationMatches": null,
+      "qualificationMatchesCache": {},
+      "suspensionsCheckCache": {},
+      "applicationContextDetails": null,
+      "chargedAmount": 0,
+      "milestonesOpeningServiceFee": {},
+      "openingServiceFee": {},
+      "serviceFeeLoadTasks": {},
+      "serviceFeeResponseCache": {},
+      "savedProposalUid": null,
+      "fixedPricePaymentMode": "milestone",
+      "hasWithdrawnBoostedApplication": null,
+      "isBlockedByOtherReasons": false,
+      "isProposalGenerationLoading": false,
+      "genAiProposalResponse": [],
+      "genAiProposalError": false,
+      "hasProfilesFetched": false,
+      "idVerificationRequired": false,
+      "tags": [],
+      "customFields": [],
+      "idVerificationResultsDictionary": {},
+      "usernameToUidDictionary": {},
+      "uidToUsernameDictionary": {},
+      "idVerificationRequiredFor": {},
+      "shouldDisplayProposalInsightsActivationNudge": false,
+      "shouldDisplayProposalInsightsReactivationNudge": false,
+      "shouldDisplayProposalInsightsRefreshedActivationNudge": false,
+      "shouldDisplayProposalInsightsRefreshedReactivationNudge": false,
+      "proposalInsightsCheckCompleted": false,
+      "proposalInsightsSmfUid": null,
+      "proposalInsightsRefreshedSmfUid": null,
+      "sri": {
+        "percent": 0,
+        "frequency": 0
+      },
+      "githubLink": null,
+      "umaTouched": false,
+      "umaThreadId": null,
+      "umaFreelancerJobFitData": null,
+      "hasUmaJobFitData": false,
+      "isNet30Buyer": false,
+      "isEnterpriseClient": false,
+      "isCoverLetterCISDetected": false,
+      "CISDetectedAttachments": [],
+      "isAiInterviewJob": false
+    },
+    "terms": {
+      "isLoading": false,
+      "isHourly": true,
+      "talentFee": null,
+      "talentFeeDebounceTimerHandler": null,
+      "talentFeeCache": null,
+      "milestones": [],
+      "chargedAmount": 35,
+      "milestonesOpeningServiceFee": {
+        "summary": {
+          "serviceFeeRate": 10,
+          "serviceFeeReason": "TF-MKT-10.0"
+        }
+      },
+      "openingServiceFee": {
+        "summary": {
+          "serviceFeeRate": 10,
+          "serviceFeeReason": "TF-MKT-10.0"
+        }
+      },
+      "serviceFeeLoadTasks": {},
+      "serviceFeeResponseCache": {
+        "2022318257600282336-1501152076581150721-1501152076581150720": {
+          "summary": {
+            "serviceFeeRate": 10,
+            "serviceFeeReason": "TF-MKT-10.0"
+          }
+        }
+      },
+      "fixedPricePaymentMode": "milestone",
+      "sri": {
+        "percent": 15,
+        "frequency": 12
+      }
+    },
+    "connects": {
+      "errors": [],
+      "tasksRunning": 0,
+      "ciphertext": null,
+      "isPriceLoading": false,
+      "pricingCache": {
+        "~022022318257600282336_1012570027_ic": {
+          "connects": 6,
+          "connectsV2Applicable": true,
+          "canBuyConnects": true,
+          "canApply": false,
+          "jobsPrice": 32,
+          "priceDetails": {
+            "pricing": {
+              "price": 32,
+              "auctionPrice": 1,
+              "context": 1
+            },
+            "auction": {
+              "id": "17472424",
+              "jobPostUid": "2022318257600282336",
+              "aboutToClose": false,
+              "closed": false,
+              "slotSize": 4,
+              "status": 1,
+              "type": 3
+            }
+          }
+        }
+      },
+      "connectsByOrg": {},
+      "flPricing": {
+        "connects": 6,
+        "connectsV2Applicable": true,
+        "canBuyConnects": true,
+        "canApply": false,
+        "jobsPrice": 32,
+        "priceDetails": {
+          "pricing": {
+            "price": 32,
+            "auctionPrice": 1,
+            "context": 1
+          },
+          "auction": {
+            "id": "17472424",
+            "jobPostUid": "2022318257600282336",
+            "aboutToClose": false,
+            "closed": false,
+            "slotSize": 4,
+            "status": 1,
+            "type": 3
+          }
+        }
+      },
+      "pendingRequests": {},
+      "lastFetchedPrice": {
+        "connects": 6,
+        "connectsV2Applicable": true,
+        "canBuyConnects": true,
+        "canApply": false,
+        "jobsPrice": 32,
+        "priceDetails": {
+          "pricing": {
+            "price": 32,
+            "auctionPrice": 1,
+            "context": 1
+          },
+          "auction": {
+            "id": "17472424",
+            "jobPostUid": "2022318257600282336",
+            "aboutToClose": false,
+            "closed": false,
+            "slotSize": 4,
+            "status": 1,
+            "type": 3
+          }
+        }
+      },
+      "connectsPaymentsBalances": null
+    },
+    "proposal-details": {
+      "errors": [],
+      "tasksRunning": 1,
+      "debug": false,
+      "fatalErrors": [],
+      "editProposalErrors": [],
+      "isCoverLetterCISDetected": false,
+      "CISDetectedAttachments": [],
+      "isInitializing": false,
+      "taskPromises": null,
+      "loaded": true,
+      "proposalDetailsV3Response": {
+        "applicantsProfileRate": 45,
+        "messageFromBuyer": null,
+        "applicantsCiphertext": "~013532ef81f0edafea",
+        "application": {
+          "dashroomUID": null,
+          "applicationUID": "2022320971109662721",
+          "gitHubRepoLink": null,
+          "isInterview": false,
+          "vendorUID": "1501152076581150720",
+          "openingUID": "2022318257600282336",
+          "occupationTitle": "Ecommerce Website Development",
+          "vendorOrgUID": "1501152076581150721",
+          "vendorSubOrgUID": "1501152076581150721",
+          "occupationUID": "1017484851352698949",
+          "coverLetter": "Hi, \n\nI am a Senior Full-Stack Engineer with 8+ years of experience. I am an execution-focused builder who does not need hand-holding. I am highly experienced with Next.js, Node.js, AWS, and the entire Shopify API ecosystem (Admin, Storefront, Webhooks, and Liquid/JSON theme automation).\n\nGithub: https://github.com/IVEWOR \nPortfolio: https://deepslog.com/\n\nI handle end-to-end execution: building the Node.js/AWS backends, setting up Webhook ingestion, and building the React/Polaris merchant UI. I also deeply understand how to inject code into themes without breaking the merchant's performance (Core Web Vitals).\n\nAvailability:\nI am available to start immediately for 30-40 hours per week.\n\nI understand strict PR workflows, I write clean code, and I ship fast. I am ready to review your Lead Dev's technical specs and get to work.\n\nBest regards,\nDeepak\n\n",
+          "viewedByClientDate": null,
+          "otherAnnotations": [
+            13,
+            14,
+            4
+          ],
+          "status": 2,
+          "attachments": [],
+          "terms": {
+            "duration": 0,
+            "chargeRate": {
+              "amount": "35"
+            },
+            "connectsBid": 31,
+            "sri": {
+              "percent": 15,
+              "frequency": 12
+            }
+          },
+          "applyingAs": 0,
+          "questionsAnswers": [],
+          "milestones": [],
+          "withdrawReason": {
+            "rid": null,
+            "reason": null,
+            "reasonRef": null,
+            "otherReason": null,
+            "message": null
+          }
+        },
+        "agency": null,
+        "complianceData": null,
+        "context": {
+          "isAgencyAdmin": false,
+          "MIN_RATE": 5,
+          "canViewTerms": true,
+          "appliedAsAgency": false,
+          "canWithdraw": true,
+          "DEFAULT_MILESTONES_MAX": 1000000,
+          "isBusinessManager": false,
+          "canChangeTerms": true,
+          "MAX_WEEKLY_RATE": 9999,
+          "engagementDurationsList": [
+            {
+              "uid": "474250516458926080",
+              "label": "More than 6 months",
+              "rid": 1
+            },
+            {
+              "uid": "474250516458926081",
+              "label": "3 to 6 months",
+              "rid": 2
+            },
+            {
+              "uid": "474250516458926082",
+              "label": "1 to 3 months",
+              "rid": 3
+            },
+            {
+              "uid": "474250516458926083",
+              "label": "Less than 1 month",
+              "rid": 4
+            }
+          ]
+        },
+        "opening": {
+          "opening": {
+            "freelancerMilestonesAllowed": false,
+            "hourlyBudgetMax": 47,
+            "hourlyBudgetMin": 25
+          },
+          "group": {
+            "uid": "531770282580668418"
+          },
+          "category": {
+            "name": "Web Development"
+          },
+          "buyer": {
+            "company": null,
+            "user": null
+          }
+        },
+        "applicant": {
+          "personUid": "1501152076581150720",
+          "ciphertext": "~013532ef81f0edafea",
+          "orgUid": "1501152076581150721",
+          "person": {
+            "personName": {
+              "firstName": "Deepak",
+              "lastName": "Jangra"
+            },
+            "uid": "1501152076581150720",
+            "isOwner": true,
+            "rid": "1012570027"
+          },
+          "organization": {
+            "rid": null,
+            "uid": "1501152076581150721",
+            "parentUid": null
+          }
+        },
+        "jobApplicationsCount": {
+          "archived": {
+            "count": 104
+          },
+          "declined": {
+            "count": 1
+          },
+          "offered": null,
+          "rejected": null,
+          "created": null,
+          "pending": null,
+          "withdrawn": {
+            "count": 2
+          },
+          "invalid": null,
+          "accepted": {
+            "count": 24
+          },
+          "replaced": null,
+          "hired": {
+            "count": 5
+          },
+          "activated": null
+        },
+        "jobDetails": {
+          "hiredApplicantNames": null,
+          "opening": {
+            "job": {
+              "openingUid": "2022318257600282336",
+              "status": 1,
+              "postedOn": "2026-02-13T14:33:40.512Z",
+              "publishTime": "2026-02-13T14:35:30.567Z",
+              "sourcingTime": null,
+              "startDate": null,
+              "deliveryDate": null,
+              "workload": "More than 30 hrs/week",
+              "contractorTier": 3,
+              "description": "About Us\n\nKrafted is an AI-powered Shopify app that builds fully branded product pages and stores from a single product link.\n\nWe operate at scale.\nWe move fast.\nWe care deeply about UX, performance, and clean architecture.\n\nWe already have a strong Lead Developer.\nNow we’re hiring someone who can execute at a high level under direction — without hand-holding.\n\nWho This Role Is For\n\nThis is NOT a learning position.\nThis is NOT for someone who needs constant guidance.\n\nWe’re looking for someone who:\n\nHas deep experience building and maintaining Shopify apps\n\nUnderstands Shopify Polaris, App Bridge, Webhooks, Admin API, Storefront API\n\nKnows Shopify theme architecture (Liquid, Sections, performance implications)\n\nHas worked with production-level SaaS apps\n\nCan take direction from a Lead Dev and implement cleanly\n\nThinks ahead and prevents issues before they happen\n\nUnderstands scalability and edge cases\n\nYou should be able to jump into a mature codebase and move.\n\nOur Stack (Must Have Experience)\n\nShopify App (public app experience required)\n\nShopify Admin API & Webhooks\n\nShopify Polaris\n\nReact / Next.js\n\nNode.js\n\nAWS (Lambda, DynamoDB or similar)\n\nGitHub (clean PR workflow)\n\nProduction debugging experience\n\nBonus:\n\nExperience with AI integrations (OpenAI API, image processing pipelines)\n\nShopify theme automation / dynamic page generation\n\nHigh-scale SaaS architecture\n\nIf you haven’t worked on a real Shopify app before — this is not the role.\n\nWhat You’ll Do\n\nImplement features from technical specs provided by Lead Dev\n\nImprove existing architecture\n\nIdentify and fix bottlenecks before they affect users\n\nOptimize performance and reduce edge-case failures\n\nReview code for long-term maintainability\n\nShip fast, but ship clean\n\nThink about user experience — not just code\n\nWhat We Care About\n\nWe care about:\n\nClean architecture\n\nPredictable systems\n\nZero unnecessary tech debt\n\nSeamless merchant experience\n\nThinking ahead\n\nWe do NOT care about:\n\nFancy resumes\n\nCorporate buzzwords\n\nYears of experience without proof\n\nShow us real Shopify app work.\n\nApplication Instructions (Important)\n\nTo be considered, include:\n\nLinks to Shopify apps you’ve worked on\n\nWhat part of the app you built\n\nA technical problem you solved that prevented future issues\n\nYour GitHub (if available)\n\nYour availability\n\nApplications without this information will not be reviewed.\n\nFinal Note\n\nWe are building something meaningful in the Shopify ecosystem.\nWe want builders who take pride in their work.\n\nIf you need heavy supervision — this won’t work.\nIf you love clean systems and solving hard problems before they explode — we want you.",
+              "info": {
+                "ciphertext": "~022022318257600282336",
+                "uid": "2022318257600282336",
+                "type": 2,
+                "access": 4,
+                "title": "Senior Shopify App Developer (Execution-Focused | Under Lead Dev)",
+                "hideBudget": false,
+                "createdOn": "2026-02-13T14:33:40.512Z",
+                "notSureProjectDuration": false,
+                "notSureFreelancersToHire": false,
+                "notSureExperienceLevel": false,
+                "notSureLocationPreference": false,
+                "premium": false
+              },
+              "extendedBudgetInfo": {
+                "hourlyBudgetMin": 25,
+                "hourlyBudgetMax": 47,
+                "hourlyBudgetType": 0
+              },
+              "engagementDuration": {
+                "uid": "474250516458926080",
+                "weeks": 52,
+                "label": "More than 6 months"
+              },
+              "sandsData": {
+                "occupation": {
+                  "freeText": null,
+                  "ontologyId": "upworkOccupation:fullstackdevelopment",
+                  "prefLabel": "Full Stack Development",
+                  "uid": "1110580755107926016"
+                },
+                "occupations": [
+                  {
+                    "freeText": null,
+                    "ontologyId": "upworkOccupation:fullstackdevelopment",
+                    "prefLabel": "Full Stack Development",
+                    "uid": "1110580755107926016"
+                  }
+                ],
+                "ontologySkills": null,
+                "additionalSkills": [
+                  {
+                    "groupId": null,
+                    "ontologyId": "upwork:webprogramming",
+                    "attributeUid": "1031626795211276288",
+                    "freeText": null,
+                    "prefLabel": "Web Development"
+                  },
+                  {
+                    "groupId": null,
+                    "ontologyId": "upwork:javascript",
+                    "attributeUid": "996364628025274383",
+                    "freeText": null,
+                    "prefLabel": "JavaScript"
+                  },
+                  {
+                    "groupId": null,
+                    "ontologyId": "upwork:shopify",
+                    "attributeUid": "1031626779570716672",
+                    "freeText": null,
+                    "prefLabel": "Shopify"
+                  },
+                  {
+                    "groupId": null,
+                    "ontologyId": "upwork:apiintegration",
+                    "attributeUid": "1110580482566246400",
+                    "freeText": null,
+                    "prefLabel": "API Integration"
+                  }
+                ]
+              },
+              "category": {
+                "name": "Web Development",
+                "urlSlug": "web-development"
+              },
+              "categoryGroup": {
+                "name": "Web, Mobile & Software Dev",
+                "urlSlug": "web-mobile-software-dev"
+              },
+              "budget": {
+                "amount": 0,
+                "currencyCode": "USD"
+              },
+              "annotations": {
+                "tags": [
+                  "contractToHireSet",
+                  "searchable",
+                  "C2HJobsOptInEducation"
+                ],
+                "customFields": {
+                  "siteSource": "desktop_rjp",
+                  "publishTime": "2026-02-13T14:35:30.567Z",
+                  "sourcingUpdateCount": "0",
+                  "sourcingUpdateForbidden": "false",
+                  "type": "RJP",
+                  "optInDescriptionAIv2": "no",
+                  "browser": "Chrome",
+                  "device": "Windows",
+                  "flowType": "RJP"
+                }
+              },
+              "attachments": [],
+              "clientActivity": {
+                "lastBuyerActivity": "2026-02-13T14:33:40.480Z",
+                "totalApplicants": 51,
+                "totalHired": 0,
+                "totalInvitedToInterview": 0,
+                "unansweredInvites": 0,
+                "invitationsSent": 0,
+                "numberOfPositionsToHire": 1
+              }
+            },
+            "qualifications": {
+              "countries": null,
+              "earnings": null,
+              "groupRecno": null,
+              "languages": null,
+              "localDescription": null,
+              "localFlexibilityDescription": null,
+              "localMarket": false,
+              "minJobSuccessScore": 0,
+              "minOdeskHours": 0,
+              "onSiteType": null,
+              "prefEnglishSkill": 0,
+              "minHoursWeek": 40,
+              "regions": null,
+              "risingTalent": false,
+              "shouldHavePortfolio": false,
+              "states": null,
+              "tests": null,
+              "timezones": null,
+              "type": "ANY",
+              "locationCheckRequired": false,
+              "group": null,
+              "location": null,
+              "locations": null
+            },
+            "questions": []
+          },
+          "buyer": {
+            "isPaymentMethodVerified": true,
+            "isEnterprise": false,
+            "info": {
+              "location": {
+                "offsetFromUtcMillis": 14400000,
+                "countryTimezone": "Asia/Tbilisi (UTC+04:00)",
+                "state": "ON",
+                "city": "Windsor",
+                "country": "Canada"
+              },
+              "stats": {
+                "totalAssignments": 100,
+                "activeAssignmentsCount": 30,
+                "hoursCount": 1989.17,
+                "feedbackCount": 54,
+                "score": 4.91,
+                "totalJobsWithHires": 79,
+                "totalCharges": {
+                  "amount": 42523.52
+                }
+              },
+              "company": {
+                "name": null,
+                "companyUid": "1230228622817648640",
+                "isEDCReplicated": null,
+                "contractDate": "2020-02-19T00:00:00.000Z",
+                "profile": {
+                  "industry": "Retail & Consumer Goods",
+                  "size": 1
+                }
+              },
+              "jobs": {
+                "openCount": 3,
+                "postedCount": 104,
+                "openJobs": [
+                  {
+                    "id": "2022232289403437539",
+                    "isPtcPrivate": false,
+                    "ciphertext": "~022022232289403437539",
+                    "title": "Senior Creative Strategist (Paid Social | Digital Product | Full Creative Ownership)",
+                    "type": "HOURLY"
+                  },
+                  {
+                    "id": "2021564150877202516",
+                    "isPtcPrivate": false,
+                    "ciphertext": "~022021564150877202516",
+                    "title": "UGC Creators Needed (Natural, Conversational, Experienced On-Camera Talent)",
+                    "type": "HOURLY"
+                  }
+                ]
+              },
+              "avgHourlyJobsRate": {
+                "amount": 16.52736065796287
+              }
+            }
+          },
+          "currentUserInfo": {
+            "owner": false
+          }
+        }
+      },
+      "proposalDetailsV3ResponseCache": {
+        "2022320971109662721": {
+          "applicantsProfileRate": 45,
+          "messageFromBuyer": null,
+          "applicantsCiphertext": "~013532ef81f0edafea",
+          "application": {
+            "dashroomUID": null,
+            "applicationUID": "2022320971109662721",
+            "gitHubRepoLink": null,
+            "isInterview": false,
+            "vendorUID": "1501152076581150720",
+            "openingUID": "2022318257600282336",
+            "occupationTitle": "Ecommerce Website Development",
+            "vendorOrgUID": "1501152076581150721",
+            "vendorSubOrgUID": "1501152076581150721",
+            "occupationUID": "1017484851352698949",
+            "coverLetter": "Hi, \n\nI am a Senior Full-Stack Engineer with 8+ years of experience. I am an execution-focused builder who does not need hand-holding. I am highly experienced with Next.js, Node.js, AWS, and the entire Shopify API ecosystem (Admin, Storefront, Webhooks, and Liquid/JSON theme automation).\n\nGithub: https://github.com/IVEWOR \nPortfolio: https://deepslog.com/\n\nI handle end-to-end execution: building the Node.js/AWS backends, setting up Webhook ingestion, and building the React/Polaris merchant UI. I also deeply understand how to inject code into themes without breaking the merchant's performance (Core Web Vitals).\n\nAvailability:\nI am available to start immediately for 30-40 hours per week.\n\nI understand strict PR workflows, I write clean code, and I ship fast. I am ready to review your Lead Dev's technical specs and get to work.\n\nBest regards,\nDeepak\n\n",
+            "viewedByClientDate": null,
+            "otherAnnotations": [
+              13,
+              14,
+              4
+            ],
+            "status": 2,
+            "attachments": [],
+            "terms": {
+              "duration": 0,
+              "chargeRate": {
+                "amount": "35"
+              },
+              "connectsBid": 31,
+              "sri": {
+                "percent": 15,
+                "frequency": 12
+              }
+            },
+            "applyingAs": 0,
+            "questionsAnswers": [],
+            "milestones": [],
+            "withdrawReason": {
+              "rid": null,
+              "reason": null,
+              "reasonRef": null,
+              "otherReason": null,
+              "message": null
+            }
+          },
+          "agency": null,
+          "complianceData": null,
+          "context": {
+            "isAgencyAdmin": false,
+            "MIN_RATE": 5,
+            "canViewTerms": true,
+            "appliedAsAgency": false,
+            "canWithdraw": true,
+            "DEFAULT_MILESTONES_MAX": 1000000,
+            "isBusinessManager": false,
+            "canChangeTerms": true,
+            "MAX_WEEKLY_RATE": 9999,
+            "engagementDurationsList": [
+              {
+                "uid": "474250516458926080",
+                "label": "More than 6 months",
+                "rid": 1
+              },
+              {
+                "uid": "474250516458926081",
+                "label": "3 to 6 months",
+                "rid": 2
+              },
+              {
+                "uid": "474250516458926082",
+                "label": "1 to 3 months",
+                "rid": 3
+              },
+              {
+                "uid": "474250516458926083",
+                "label": "Less than 1 month",
+                "rid": 4
+              }
+            ]
+          },
+          "opening": {
+            "opening": {
+              "freelancerMilestonesAllowed": false,
+              "hourlyBudgetMax": 47,
+              "hourlyBudgetMin": 25
+            },
+            "group": {
+              "uid": "531770282580668418"
+            },
+            "category": {
+              "name": "Web Development"
+            },
+            "buyer": {
+              "company": null,
+              "user": null
+            }
+          },
+          "applicant": {
+            "personUid": "1501152076581150720",
+            "ciphertext": "~013532ef81f0edafea",
+            "orgUid": "1501152076581150721",
+            "person": {
+              "personName": {
+                "firstName": "Deepak",
+                "lastName": "Jangra"
+              },
+              "uid": "1501152076581150720",
+              "isOwner": true,
+              "rid": "1012570027"
+            },
+            "organization": {
+              "rid": null,
+              "uid": "1501152076581150721",
+              "parentUid": null
+            }
+          },
+          "jobApplicationsCount": {
+            "archived": {
+              "count": 104
+            },
+            "declined": {
+              "count": 1
+            },
+            "offered": null,
+            "rejected": null,
+            "created": null,
+            "pending": null,
+            "withdrawn": {
+              "count": 2
+            },
+            "invalid": null,
+            "accepted": {
+              "count": 24
+            },
+            "replaced": null,
+            "hired": {
+              "count": 5
+            },
+            "activated": null
+          },
+          "jobDetails": {
+            "hiredApplicantNames": null,
+            "opening": {
+              "job": {
+                "openingUid": "2022318257600282336",
+                "status": 1,
+                "postedOn": "2026-02-13T14:33:40.512Z",
+                "publishTime": "2026-02-13T14:35:30.567Z",
+                "sourcingTime": null,
+                "startDate": null,
+                "deliveryDate": null,
+                "workload": "More than 30 hrs/week",
+                "contractorTier": 3,
+                "description": "About Us\n\nKrafted is an AI-powered Shopify app that builds fully branded product pages and stores from a single product link.\n\nWe operate at scale.\nWe move fast.\nWe care deeply about UX, performance, and clean architecture.\n\nWe already have a strong Lead Developer.\nNow we’re hiring someone who can execute at a high level under direction — without hand-holding.\n\nWho This Role Is For\n\nThis is NOT a learning position.\nThis is NOT for someone who needs constant guidance.\n\nWe’re looking for someone who:\n\nHas deep experience building and maintaining Shopify apps\n\nUnderstands Shopify Polaris, App Bridge, Webhooks, Admin API, Storefront API\n\nKnows Shopify theme architecture (Liquid, Sections, performance implications)\n\nHas worked with production-level SaaS apps\n\nCan take direction from a Lead Dev and implement cleanly\n\nThinks ahead and prevents issues before they happen\n\nUnderstands scalability and edge cases\n\nYou should be able to jump into a mature codebase and move.\n\nOur Stack (Must Have Experience)\n\nShopify App (public app experience required)\n\nShopify Admin API & Webhooks\n\nShopify Polaris\n\nReact / Next.js\n\nNode.js\n\nAWS (Lambda, DynamoDB or similar)\n\nGitHub (clean PR workflow)\n\nProduction debugging experience\n\nBonus:\n\nExperience with AI integrations (OpenAI API, image processing pipelines)\n\nShopify theme automation / dynamic page generation\n\nHigh-scale SaaS architecture\n\nIf you haven’t worked on a real Shopify app before — this is not the role.\n\nWhat You’ll Do\n\nImplement features from technical specs provided by Lead Dev\n\nImprove existing architecture\n\nIdentify and fix bottlenecks before they affect users\n\nOptimize performance and reduce edge-case failures\n\nReview code for long-term maintainability\n\nShip fast, but ship clean\n\nThink about user experience — not just code\n\nWhat We Care About\n\nWe care about:\n\nClean architecture\n\nPredictable systems\n\nZero unnecessary tech debt\n\nSeamless merchant experience\n\nThinking ahead\n\nWe do NOT care about:\n\nFancy resumes\n\nCorporate buzzwords\n\nYears of experience without proof\n\nShow us real Shopify app work.\n\nApplication Instructions (Important)\n\nTo be considered, include:\n\nLinks to Shopify apps you’ve worked on\n\nWhat part of the app you built\n\nA technical problem you solved that prevented future issues\n\nYour GitHub (if available)\n\nYour availability\n\nApplications without this information will not be reviewed.\n\nFinal Note\n\nWe are building something meaningful in the Shopify ecosystem.\nWe want builders who take pride in their work.\n\nIf you need heavy supervision — this won’t work.\nIf you love clean systems and solving hard problems before they explode — we want you.",
+                "info": {
+                  "ciphertext": "~022022318257600282336",
+                  "uid": "2022318257600282336",
+                  "type": 2,
+                  "access": 4,
+                  "title": "Senior Shopify App Developer (Execution-Focused | Under Lead Dev)",
+                  "hideBudget": false,
+                  "createdOn": "2026-02-13T14:33:40.512Z",
+                  "notSureProjectDuration": false,
+                  "notSureFreelancersToHire": false,
+                  "notSureExperienceLevel": false,
+                  "notSureLocationPreference": false,
+                  "premium": false
+                },
+                "extendedBudgetInfo": {
+                  "hourlyBudgetMin": 25,
+                  "hourlyBudgetMax": 47,
+                  "hourlyBudgetType": 0
+                },
+                "engagementDuration": {
+                  "uid": "474250516458926080",
+                  "weeks": 52,
+                  "label": "More than 6 months"
+                },
+                "sandsData": {
+                  "occupation": {
+                    "freeText": null,
+                    "ontologyId": "upworkOccupation:fullstackdevelopment",
+                    "prefLabel": "Full Stack Development",
+                    "uid": "1110580755107926016"
+                  },
+                  "occupations": [
+                    {
+                      "freeText": null,
+                      "ontologyId": "upworkOccupation:fullstackdevelopment",
+                      "prefLabel": "Full Stack Development",
+                      "uid": "1110580755107926016"
+                    }
+                  ],
+                  "ontologySkills": null,
+                  "additionalSkills": [
+                    {
+                      "groupId": null,
+                      "ontologyId": "upwork:webprogramming",
+                      "attributeUid": "1031626795211276288",
+                      "freeText": null,
+                      "prefLabel": "Web Development"
+                    },
+                    {
+                      "groupId": null,
+                      "ontologyId": "upwork:javascript",
+                      "attributeUid": "996364628025274383",
+                      "freeText": null,
+                      "prefLabel": "JavaScript"
+                    },
+                    {
+                      "groupId": null,
+                      "ontologyId": "upwork:shopify",
+                      "attributeUid": "1031626779570716672",
+                      "freeText": null,
+                      "prefLabel": "Shopify"
+                    },
+                    {
+                      "groupId": null,
+                      "ontologyId": "upwork:apiintegration",
+                      "attributeUid": "1110580482566246400",
+                      "freeText": null,
+                      "prefLabel": "API Integration"
+                    }
+                  ]
+                },
+                "category": {
+                  "name": "Web Development",
+                  "urlSlug": "web-development"
+                },
+                "categoryGroup": {
+                  "name": "Web, Mobile & Software Dev",
+                  "urlSlug": "web-mobile-software-dev"
+                },
+                "budget": {
+                  "amount": 0,
+                  "currencyCode": "USD"
+                },
+                "annotations": {
+                  "tags": [
+                    "contractToHireSet",
+                    "searchable",
+                    "C2HJobsOptInEducation"
+                  ],
+                  "customFields": {
+                    "siteSource": "desktop_rjp",
+                    "publishTime": "2026-02-13T14:35:30.567Z",
+                    "sourcingUpdateCount": "0",
+                    "sourcingUpdateForbidden": "false",
+                    "type": "RJP",
+                    "optInDescriptionAIv2": "no",
+                    "browser": "Chrome",
+                    "device": "Windows",
+                    "flowType": "RJP"
+                  }
+                },
+                "attachments": [],
+                "clientActivity": {
+                  "lastBuyerActivity": "2026-02-13T14:33:40.480Z",
+                  "totalApplicants": 51,
+                  "totalHired": 0,
+                  "totalInvitedToInterview": 0,
+                  "unansweredInvites": 0,
+                  "invitationsSent": 0,
+                  "numberOfPositionsToHire": 1
+                }
+              },
+              "qualifications": {
+                "countries": null,
+                "earnings": null,
+                "groupRecno": null,
+                "languages": null,
+                "localDescription": null,
+                "localFlexibilityDescription": null,
+                "localMarket": false,
+                "minJobSuccessScore": 0,
+                "minOdeskHours": 0,
+                "onSiteType": null,
+                "prefEnglishSkill": 0,
+                "minHoursWeek": 40,
+                "regions": null,
+                "risingTalent": false,
+                "shouldHavePortfolio": false,
+                "states": null,
+                "tests": null,
+                "timezones": null,
+                "type": "ANY",
+                "locationCheckRequired": false,
+                "group": null,
+                "location": null,
+                "locations": null
+              },
+              "questions": []
+            },
+            "buyer": {
+              "isPaymentMethodVerified": true,
+              "isEnterprise": false,
+              "info": {
+                "location": {
+                  "offsetFromUtcMillis": 14400000,
+                  "countryTimezone": "Asia/Tbilisi (UTC+04:00)",
+                  "state": "ON",
+                  "city": "Windsor",
+                  "country": "Canada"
+                },
+                "stats": {
+                  "totalAssignments": 100,
+                  "activeAssignmentsCount": 30,
+                  "hoursCount": 1989.17,
+                  "feedbackCount": 54,
+                  "score": 4.91,
+                  "totalJobsWithHires": 79,
+                  "totalCharges": {
+                    "amount": 42523.52
+                  }
+                },
+                "company": {
+                  "name": null,
+                  "companyUid": "1230228622817648640",
+                  "isEDCReplicated": null,
+                  "contractDate": "2020-02-19T00:00:00.000Z",
+                  "profile": {
+                    "industry": "Retail & Consumer Goods",
+                    "size": 1
+                  }
+                },
+                "jobs": {
+                  "openCount": 3,
+                  "postedCount": 104,
+                  "openJobs": [
+                    {
+                      "id": "2022232289403437539",
+                      "isPtcPrivate": false,
+                      "ciphertext": "~022022232289403437539",
+                      "title": "Senior Creative Strategist (Paid Social | Digital Product | Full Creative Ownership)",
+                      "type": "HOURLY"
+                    },
+                    {
+                      "id": "2021564150877202516",
+                      "isPtcPrivate": false,
+                      "ciphertext": "~022021564150877202516",
+                      "title": "UGC Creators Needed (Natural, Conversational, Experienced On-Camera Talent)",
+                      "type": "HOURLY"
+                    }
+                  ]
+                },
+                "avgHourlyJobsRate": {
+                  "amount": 16.52736065796287
+                }
+              }
+            },
+            "currentUserInfo": {
+              "owner": false
+            }
+          }
+        }
+      },
+      "proposalContextDetails": {
+        "isAgencyAdmin": false,
+        "MIN_RATE": 5,
+        "canViewTerms": true,
+        "appliedAsAgency": false,
+        "canWithdraw": true,
+        "DEFAULT_MILESTONES_MAX": 1000000,
+        "isBusinessManager": false,
+        "canChangeTerms": true,
+        "MAX_WEEKLY_RATE": 9999,
+        "engagementDurationsList": [
+          {
+            "uid": "474250516458926080",
+            "label": "More than 6 months",
+            "rid": 1
+          },
+          {
+            "uid": "474250516458926081",
+            "label": "3 to 6 months",
+            "rid": 2
+          },
+          {
+            "uid": "474250516458926082",
+            "label": "1 to 3 months",
+            "rid": 3
+          },
+          {
+            "uid": "474250516458926083",
+            "label": "Less than 1 month",
+            "rid": 4
+          }
+        ]
+      },
+      "client": {
+        "buyer": {
+          "info": {
+            "company": {
+              "contractDate": "2020-02-19T00:00:00.000Z",
+              "profile": null,
+              "id": "3ctwklt0q6bhv-7qtfx1ew"
+            },
+            "location": {
+              "country": "Canada",
+              "city": "Windsor",
+              "state": "ON",
+              "countryTimezone": "Asia/Tbilisi (UTC+04:00)",
+              "worldRegion": null,
+              "offsetFromUtcMillis": 14400000
+            },
+            "jobs": {
+              "postedCount": 104,
+              "filledCount": 61,
+              "openCount": 3
+            },
+            "stats": {
+              "feedbackCount": 54,
+              "hoursCount": 1989.17,
+              "totalCharges": {
+                "amount": 42523.52,
+                "currencyCode": "USD"
+              },
+              "totalAssignments": 100,
+              "activeAssignmentsCount": 30,
+              "score": 4.91,
+              "totalJobsWithHires": 79
+            },
+            "logo": null,
+            "avgHourlyJobsRate": {
+              "amount": 16.52736065796287,
+              "currencyCode": "USD"
+            }
+          },
+          "cssTier": null,
+          "isPaymentMethodVerified": true,
+          "isEnterprise": false
+        },
+        "activity": {
+          "lastBuyerActivity": "2026-02-13T14:33:40.480Z",
+          "numberOfPositionsToHire": 1,
+          "totalApplicants": 51,
+          "totalInvitedToInterview": 0,
+          "totalHired": 0,
+          "unansweredInvites": 0,
+          "invitationsSent": 0
+        },
+        "jobInfo": {
+          "status": 1
+        }
+      },
+      "clientsInfo": {
+        "2022318257600282336": {
+          "buyer": {
+            "info": {
+              "company": {
+                "contractDate": "2020-02-19T00:00:00.000Z",
+                "profile": null,
+                "id": "3ctwklt0q6bhv-7qtfx1ew"
+              },
+              "location": {
+                "country": "Canada",
+                "city": "Windsor",
+                "state": "ON",
+                "countryTimezone": "Asia/Tbilisi (UTC+04:00)",
+                "worldRegion": null,
+                "offsetFromUtcMillis": 14400000
+              },
+              "jobs": {
+                "postedCount": 104,
+                "filledCount": 61,
+                "openCount": 3
+              },
+              "stats": {
+                "feedbackCount": 54,
+                "hoursCount": 1989.17,
+                "totalCharges": {
+                  "amount": 42523.52,
+                  "currencyCode": "USD"
+                },
+                "totalAssignments": 100,
+                "activeAssignmentsCount": 30,
+                "score": 4.91,
+                "totalJobsWithHires": 79
+              },
+              "logo": null,
+              "avgHourlyJobsRate": {
+                "amount": 16.52736065796287,
+                "currencyCode": "USD"
+              }
+            },
+            "cssTier": null,
+            "isPaymentMethodVerified": true,
+            "isEnterprise": false
+          },
+          "activity": {
+            "lastBuyerActivity": "2026-02-13T14:33:40.480Z",
+            "numberOfPositionsToHire": 1,
+            "totalApplicants": 51,
+            "totalInvitedToInterview": 0,
+            "totalHired": 0,
+            "unansweredInvites": 0,
+            "invitationsSent": 0
+          },
+          "jobInfo": {
+            "status": 1
+          }
+        }
+      },
+      "isTermsEditing": false,
+      "estimatedDurationRid": 0,
+      "declineProposalReasons": [
+        [
+          "141",
+          "Applied by mistake",
+          null
+        ],
+        [
+          "142",
+          "Rate too low",
+          null
+        ],
+        [
+          "143",
+          "Scheduling conflict with client",
+          null
+        ],
+        [
+          "144",
+          "Unresponsive client",
+          null
+        ],
+        [
+          "145",
+          "Inappropriate client behavior",
+          null
+        ],
+        [
+          "146",
+          "Other",
+          "API_REAS_REJECT_OTHER"
+        ]
+      ],
+      "withdrawnProposals": {},
+      "specializedProfiles": [
+        {
+          "profileUid": "1780969398386692096",
+          "rank": 1,
+          "status": 2,
+          "title": "Shopify Expert & Headless Architect | Hydrogen, Liquid & Custom Apps",
+          "hourlyRate": {
+            "currencyCode": "USD",
+            "amount": 45
+          },
+          "occupations": [
+            {
+              "occupationUID": "1017484851352698949",
+              "prefLabel": "Ecommerce Website Development"
+            }
+          ],
+          "selectedOccupation": {
+            "occupationUID": "1017484851352698949",
+            "prefLabel": "Ecommerce Website Development"
+          }
+        },
+        {
+          "profileUid": "1919080127606816779",
+          "rank": 2,
+          "status": 2,
+          "title": "Senior WordPress Developer | Custom Themes, Plugins & Speed Optimize",
+          "hourlyRate": {
+            "currencyCode": "USD",
+            "amount": 45
+          },
+          "occupations": [
+            {
+              "occupationUID": "1044578476142100494",
+              "prefLabel": "Web Design"
+            }
+          ],
+          "selectedOccupation": {
+            "occupationUID": "1044578476142100494",
+            "prefLabel": "Web Design"
+          }
+        }
+      ],
+      "occupationSelected": {
+        "occupationUID": "1017484851352698949",
+        "prefLabel": "Ecommerce Website Development"
+      },
+      "dashRoomUid": "",
+      "dashRoomUrl": null,
+      "proposalUid": "2022320971109662721",
+      "complianceData": null,
+      "newTalentSnackbarSmfUid": null,
+      "flpReactivationSmfUid": null,
+      "auction": {
+        "id": 17472424,
+        "jobPostUid": "2022318257600282336",
+        "status": 1,
+        "slotSize": 4,
+        "closed": false,
+        "aboutToClose": false,
+        "type": 3
+      },
+      "jobPrice": 32,
+      "isAuctionLoading": false,
+      "isConsultationsSnackbarVisible": false,
+      "isReactivationSnackbarVisible": false,
+      "jobApplicationsCount": 272,
+      "auctionAndPrice": {
+        "connects": 0,
+        "canBuyConnects": false,
+        "canApply": false,
+        "jobsPrice": 32,
+        "connectsV2Applicable": true,
+        "priceDetails": {
+          "auction": {
+            "id": 17472424,
+            "jobPostUid": "2022318257600282336",
+            "status": 1,
+            "slotSize": 4,
+            "closed": false,
+            "aboutToClose": false,
+            "type": 3
+          },
+          "pricing": {
+            "price": 32,
+            "context": 1,
+            "auctionPrice": 1
+          }
+        }
+      },
+      "proposalInsightsData": {
+        "openingId": "2022318257600282336",
+        "totalOpenedProposals": 0,
+        "totalBiddingFLsWithInterest": 56,
+        "totalBiddingFLsWithCerts": 0,
+        "avgEarningsTotal": 198899.36655172423,
+        "avgCompletedJobs": 70.896552,
+        "avgYearsOnUpwork": 8.09648562069,
+        "avgBiddingJSS": 0.984360185185,
+        "avgBiddingJSSWithBadges": 0.985863265306,
+        "avgBiddingJSSWithMessage": 0,
+        "avgBiddingJSSOver90": 0.992481,
+        "avgConnectsUsed": 32.670326,
+        "avgConnectsUsedWithBadges": 33,
+        "avgConnectsUsedWithMessage": 0,
+        "top5Skills": [
+          "Shopify Website Design",
+          "Shopify Development",
+          "Ecommerce",
+          "Shopify Dropshipping",
+          "Full-Stack Development"
+        ],
+        "top5SkillsOccurrences": [
+          6,
+          6,
+          5,
+          3,
+          3
+        ],
+        "top5Certs": [
+          "6",
+          "6",
+          "5",
+          "3",
+          "3"
+        ],
+        "top5CertSkills": [],
+        "wordCloudTitle": [],
+        "snowflakeLoadTime": "2026-02-13T16:34:26.483Z",
+        "totalBiddingFLsShortlisted": 0,
+        "totalBiddingFLsMessaged": 0,
+        "avgConnectsUsedJSSOver90": 31.757578,
+        "lastDataTs": "2026-02-13T16:34:26.483Z",
+        "totalProposals": 56
+      },
+      "proposalInsightsStatus": true,
+      "proposalInsightsInCurrentSubscription": true,
+      "aiInterviewSummary": {
+        "status": "0",
+        "jobProposalId": "2022320971109662721",
+        "videos": [],
+        "transcriptFeeds": [],
+        "questionResults": [],
+        "startTime": null
+      },
+      "idvStatus": true
+    },
+    "proposal-direct-message": {
+      "errors": [],
+      "tasksRunning": 0,
+      "isUserAllowedToUseDirectMessage": false,
+      "leftMessageCount": 0,
+      "directMessageText": "",
+      "isSwitchEnabled": false,
+      "allowedNumberOfSIDMRoomsPerDay": 0,
+      "roomId": null,
+      "initialMessageSent": null
+    },
+    "ontology": {
+      "changes": null
+    },
+    "militaryVeteran": {
+      "verificationsServiceHistory": {
+        "type": null,
+        "serviceHistory": null
+      },
+      "fullServiceHistory": {
+        "loading": false,
+        "success": false,
+        "error": false,
+        "serviceHistory": null
+      },
+      "countries": {
+        "countries": [],
+        "loading": false,
+        "success": false,
+        "error": false
+      },
+      "serviceHistoryAdd": {
+        "loading": false,
+        "success": false,
+        "error": false
+      },
+      "serviceHistoryEdit": {
+        "loading": false,
+        "success": false,
+        "error": false
+      },
+      "serviceHistoryDelete": {
+        "loading": false,
+        "success": false,
+        "error": false
+      }
+    },
+    "popularProjects": {
+      "profileUid": null,
+      "isProcessing": false,
+      "popularProjects": null,
+      "isCreatePermissionGranted": false
+    },
+    "consultations": {
+      "isCatalogConsultationsEligible": null,
+      "instantConsultationsAvailability": {
+        "available": false,
+        "availableUntilDateTime": null
+      },
+      "isInstantConsultationsEligible": null,
+      "profileUid": null,
+      "projects": null,
+      "INSTANT_CONSULTATION_STORAGE_KEY": "fe.app.profile.instantConsultationPopoverShown"
+    },
+    "diversityCertification": {
+      "diversityOrganizationDetails": {
+        "isLoading": false,
+        "data": {}
+      },
+      "diversitySavedAddresses": {
+        "isLoading": false,
+        "data": []
+      },
+      "organizationDiversityCertificates": {
+        "isLoading": false,
+        "data": []
+      },
+      "organizationRelatedDiversityCertificates": {
+        "data": [],
+        "isLoading": false
+      },
+      "supportedDiversityCertificates": {
+        "isLoading": false,
+        "data": []
+      },
+      "businessName": ""
+    },
+    "profileViewer": {
+      "loadedDetails": false,
+      "loadedAuxiliaryData": false,
+      "isSpecializedProfileLoading": false,
+      "isPortraitUpdatingSignalEnabled": false,
+      "isApiUser": false,
+      "proposalId": null,
+      "jobId": null,
+      "isEditModeEnabled": false,
+      "isDisabledEditMode": false,
+      "lastId": null,
+      "profile": null,
+      "experiments": null,
+      "workHistoryClientLocations": {},
+      "selectedSpecializedProfileUid": null,
+      "testimonials": [],
+      "ratingAggregates": null,
+      "context": {
+        "isVisitor": false,
+        "isOwner": false,
+        "isClient": false
+      },
+      "options": {
+        "client": {
+          "canHire": false,
+          "canInvite": false,
+          "canSave": false,
+          "isHireButtonVisible": false,
+          "isHideButtonDisabled": false,
+          "isInviteButtonVisible": false,
+          "isInviteButtonDisabled": false,
+          "isSuspendedToHire": false,
+          "isSuspendedToInvite": false
+        },
+        "isUnavailableForClientsInterview": false,
+        "isHideEarnings": false,
+        "locationViewType": null,
+        "isUnacceptedProfileByoHireEnabled": false,
+        "isDetectRedirectButtonDisabled": false,
+        "isAllocatedForDiversityCertifications": false
+      },
+      "person": null,
+      "portfolioV2": {
+        "isLoading": false,
+        "draftCurrentPage": 1,
+        "draftCurrentPageLimit": 3,
+        "draftCurrentPageProjects": [],
+        "draftTotalProjects": 0,
+        "publishedCurrentPage": 1,
+        "publishedCurrentPageLimit": 3,
+        "publishedCurrentPageProjects": [],
+        "publishedTotalProjects": 0
+      },
+      "qt": null,
+      "ff": null,
+      "feedback": {
+        "isLoading": false,
+        "feedbacks": {}
+      },
+      "relevantSkills": [],
+      "highlightedSkillsUids": [],
+      "workHistory": {
+        "loadingCounter": 0,
+        "selectedSortByType": {
+          "asNumber": 1,
+          "name": "Newest",
+          "label": "cfeui_workHistory_SortByTypesLabel_283.NEWEST_FIRST"
+        },
+        "selectedFilterPtc": false,
+        "assignments": [],
+        "assignmentsCompleted": {
+          "currentPage": 1,
+          "pageItems": [],
+          "itemsPerPage": 10,
+          "totalItems": 0,
+          "sortByType": {
+            "asNumber": 1,
+            "name": "Newest",
+            "label": "cfeui_workHistory_SortByTypesLabel_283.NEWEST_FIRST"
+          }
+        },
+        "assignmentsInProgress": {
+          "currentPage": 1,
+          "pageItems": [],
+          "itemsPerPage": 10,
+          "totalItems": 0,
+          "sortByType": {
+            "asNumber": 1,
+            "name": "Newest",
+            "label": "cfeui_workHistory_SortByTypesLabel_283.NEWEST_FIRST"
+          }
+        },
+        "assignmentsRelevant": {
+          "currentPage": 1,
+          "pageItems": [],
+          "itemsPerPage": 10,
+          "totalItems": 0,
+          "sortByType": {
+            "asNumber": 1,
+            "name": "Newest",
+            "label": "cfeui_workHistory_SortByTypesLabel_283.NEWEST_FIRST"
+          }
+        },
+        "assignmentsHighlighted": {
+          "currentPage": 1,
+          "pageItems": [],
+          "itemsPerPage": 10,
+          "totalItems": 0,
+          "sortByType": {
+            "asNumber": 1,
+            "name": "Newest",
+            "label": "cfeui_workHistory_SortByTypesLabel_283.NEWEST_FIRST"
+          }
+        },
+        "relevantOpeningRids": [],
+        "relevantContractId": null
+      },
+      "relatedSkills": [],
+      "diversityCertificates": null,
+      "organizationDiversityCertificates": [],
+      "associatedAgencyDiversityClassifications": {},
+      "relevantWorkExperience": {},
+      "isForDynamicProfile": false,
+      "isDynamicProfileNavbarHeaderVisible": false,
+      "isNet30Client": false,
+      "profilePartnerVerifications": [],
+      "isDisplayFreelancerCompanyHistoryClient": false
+    },
+    "tracing": {
+      "native": {
+        "span": {
+          "id": "63c77d54-1f83-4a19-a022-e10151123840",
+          "parentId": "9cd5e8e4a1aba3af-AMD",
+          "traceId": "9cd5e8e4a1aba3af-AMD",
+          "isPopulated": true,
+          "geoIpHeader": "IN"
+        }
+      }
+    },
+    "context": {
+      "loaded": true,
+      "loading": false,
+      "error": null,
+      "isLoggedIn": true,
+      "auth": true
+    },
+    "orgs": {
+      "current": {
+        "id": "1501152076581150721",
+        "rid": null,
+        "type": "SOLE_PROPRIETOR",
+        "legacyType": "VENDOR",
+        "enterpriseType": null,
+        "title": "Deepak Jangra",
+        "typeTitle": "Freelancer",
+        "photoUrl": "https://www.upwork.com/profile-portraits/c1lv-IuG4Z0Lk1oglCN7V7XfM-wyJxvUQvDFRHuujHA6rcrV8Bpb1NSSofD7l8UpQ1",
+        "flag": {
+          "client": false,
+          "vendor": true,
+          "agency": false,
+          "individual": true
+        },
+        "portrait100": "https://www.upwork.com/profile-portraits/c1lv-IuG4Z0Lk1oglCN7V7XfM-wyJxvUQvDFRHuujHA6psHvKfWxf1qWaNgy7GDhIP",
+        "monetizedTitle": "Freelancer"
+      },
+      "orgs": [
+        {
+          "id": "1501152076581150721",
+          "rid": null,
+          "title": "Deepak Jangra",
+          "enterpriseType": null,
+          "type": "SoleProprietor",
+          "legacyType": "Vendor",
+          "typeTitle": "Freelancer",
+          "photoUrl": "https://www.upwork.com/profile-portraits/c1lv-IuG4Z0Lk1oglCN7V7XfM-wyJxvUQvDFRHuujHA6rcrV8Bpb1NSSofD7l8UpQ1",
+          "monetizedTitle": "Freelancer"
+        },
+        {
+          "id": "1772401973709918208",
+          "rid": "1012646407",
+          "title": "Forged Pixel",
+          "enterpriseType": null,
+          "type": "Business",
+          "legacyType": "Vendor",
+          "typeTitle": "Agency",
+          "photoUrl": null,
+          "monetizedTitle": "Agency"
+        }
+      ],
+      "loading": false,
+      "loaded": true
+    },
+    "user": {
+      "id": "1501152076581150720",
+      "rid": "1012570027",
+      "nid": "1533b21b",
+      "loading": false,
+      "loaded": true,
+      "isSudo": false
+    },
+    "visitor": {
+      "id": "49.43.133.166.1743690401419000",
+      "ip": "49.43.133.106"
+    },
+    "vpn": {
+      "isVpn": false,
+      "loading": false,
+      "loaded": true,
+      "error": null
+    },
+    "organizations": {
+      "items": [
+        {
+          "label": "Deepak Jangra",
+          "photo_url": "https://www.upwork.com/profile-portraits/c1lv-IuG4Z0Lk1oglCN7V7XfM-wyJxvUQvDFRHuujHA6rcrV8Bpb1NSSofD7l8UpQ1",
+          "uid": "1501152076581150721",
+          "id": "d1012570027",
+          "link": "/signup/home?companyReference=d1012570027",
+          "type": "freelancer",
+          "type_title": "Freelancer",
+          "is_active": true,
+          "monetizedTitle": "Freelancer",
+          "portrait100": "https://www.upwork.com/profile-portraits/c1lv-IuG4Z0Lk1oglCN7V7XfM-wyJxvUQvDFRHuujHA6psHvKfWxf1qWaNgy7GDhIP"
+        },
+        {
+          "label": "Forged Pixel",
+          "photo_url": null,
+          "uid": "1772401973709918208",
+          "id": "1012646407",
+          "link": "/signup/home?companyReference=1012646407",
+          "type": "agency",
+          "type_title": "Agency",
+          "is_active": false,
+          "monetizedTitle": "Agency"
+        }
+      ],
+      "activeItem": {
+        "label": "Deepak Jangra",
+        "photo_url": "https://www.upwork.com/profile-portraits/c1lv-IuG4Z0Lk1oglCN7V7XfM-wyJxvUQvDFRHuujHA6rcrV8Bpb1NSSofD7l8UpQ1",
+        "uid": "1501152076581150721",
+        "id": "d1012570027",
+        "link": "/signup/home?companyReference=d1012570027",
+        "type": "freelancer",
+        "type_title": "Freelancer",
+        "is_active": true,
+        "monetizedTitle": "Freelancer",
+        "portrait100": "https://www.upwork.com/profile-portraits/c1lv-IuG4Z0Lk1oglCN7V7XfM-wyJxvUQvDFRHuujHA6psHvKfWxf1qWaNgy7GDhIP"
+      }
+    },
+    "currency": {
+      "currencyRate": null,
+      "currencyCode": null,
+      "currencyPopupShow": null,
+      "currencyName": null,
+      "currencySymbol": null
+    },
+    "bot": {
+      "isBot": false,
+      "loaded": true
+    },
+    "flags": {
+      "qt": {
+        "IncreaseInvitationDeclineResponseRate": "Control",
+        "ADS-1457_FreeConnectsDelay": "Control",
+        "CI12577UniversalSearch": "Control"
+      },
+      "qtAllocationType": {},
+      "ff": {
+        "CLABS267CopyAndDesignChangesAISettingsModal": true,
+        "TRTN4653EnableEducationModal": true,
+        "JPUseNewListsApp": true,
+        "CFE9191ApplyWithSpecializedProfile": true,
+        "TRTN4111FlpReactivationNudges": true,
+        "TRTN4013UseNewTNSEndpointToCheckIfIDVNeeded": true,
+        "TRTN4093UseNewTNSEndpointToCheckAgencyContractors": true,
+        "tspIDVerificationForDomesticFlow": true,
+        "TLABS51UmaReference": true,
+        "cttnsdCISDetectionInProposalSubmissionQT2": true,
+        "cttnsdCISPreventInProposalAttachmentQT": true,
+        "TACT4217UmaProposalWritingV4Enabled": true,
+        "TM417RefreshFLPNudges": true,
+        "ADS1622AdCreditsBoostedProposals": true,
+        "FUN926DMCreationViaProposals": true,
+        "CFE14131PurchasedInvitationBadgeFreelancer": true,
+        "UPL49EnableTalentProposalGeneration": true,
+        "WMP5479ScheduleRateIncrease": true,
+        "WMP6325EnterpriseScheduledRateIncreaseMVP": false,
+        "CLABS279DynamicProfilesAndAutomatedRecruiter": true,
+        "CA41CodeCleanse": false,
+        "TONB4448RedesignedPortfolioV2": true,
+        "DFE2555LaunchAgencyPlusMonetization": true,
+        "ADS2819BooPropSurveyModalLaunch": false,
+        "TACT2437AiInterviewerFreelancerProposal": true,
+        "FEE1562FsfVariablePricing": true,
+        "ADS3347BoostedProposalsEmptyState": true,
+        "DynamiteFSFDataEntryL2": true,
+        "ADS2129AvailabilityBadgeWithAgencyConnects": true,
+        "ADS1622AdCredits": true,
+        "ADS1622AdCreditsAvailabilityBadge": true,
+        "ADS1622AdCreditsBoostedProfiles": true,
+        "ADS3334AvailabilityBadgePausedStatus": true,
+        "SFE4332LiftedJobs": false,
+        "ADS3689UmaFreelancerAds": true,
+        "DynamiteChargeV2": true,
+        "ADS4283MyStatsDiscovery": true,
+        "IncreaseInvitationDeclineResponseRate": false,
+        "ADS1457FreeConnectsDelay": false,
+        "WEBF1122ImpactIntegration": true,
+        "NextGenIA": false,
+        "CI10270Air2Dot5QTAllocations": false,
+        "CI10857Air3Dot0": false,
+        "CI12577UniversalSearch": false,
+        "MP16400Air3Migration": false,
+        "SSINavUser": false,
+        "SecAIBnrOn": false,
+        "air2Dot76Qt": false,
+        "i18nGA": false,
+        "CI11132Air2Dot75": true,
+        "CI17409DarkModeUI": true,
+        "CI9570Air2Dot5": true,
+        "JPAir3": true,
+        "OTBnrOn": true,
+        "SSINavUserBpa": true,
+        "TONB2256Air3Migration": true,
+        "air2Dot76": true,
+        "i18nOn": true
+      },
+      "computedName": {
+        "IncreaseInvitationDeclineResponseRate": "IncreaseInvitationDeclineResponseRate",
+        "ADS-1457_FreeConnectsDelay": "ADS-1457_FreeConnectsDelay",
+        "CI12577UniversalSearch": "CI12577UniversalSearch"
+      }
+    },
+    "geo": {
+      "countryCode": "IN",
+      "promise": null
+    },
+    "i18n": {
+      "routeParams": {}
+    },
+    "umq": {
+      "width": 1217,
+      "mobile": false,
+      "desktop": false,
+      "tablet": false
+    },
+    "tracking": {
+      "location": "proposal_details",
+      "visitorApiKey": null,
+      "loading": null,
+      "loaded": null,
+      "promise": null,
+      "error": null,
+      "suit2Enabled": true,
+      "context": {
+        "visitor_id": "49.43.133.166.1743690401419000",
+        "user_uid": "1501152076581150720",
+        "user_nid": "1533b21b",
+        "organization_uid": "1501152076581150721",
+        "organization_type_title": "Freelancer",
+        "user_is_sudo": false,
+        "is_logged_in": true
+      }
+    },
+    "theme": {
+      "isSystemThemeMode": null,
+      "designSystem": "air-3"
+    },
+    "statsig": {
+      "experiments": {
+        "trtn-5452proposalinsights": {
+          "name": "Control",
+          "params": {
+            "testParam": ""
+          }
+        },
+        "paid_idv_qt": {
+          "name": null,
+          "params": {}
+        },
+        "fjp_automagical_invite": {
+          "name": "Control",
+          "params": {
+            "cell": "Control"
+          }
+        }
+      }
+    },
+    "genAiComponents": {
+      "isLoading": false,
+      "isPrivacySettingsLoaded": false
+    },
+    "jobDetails": {
+      "cache": false,
+      "job": null,
+      "buyer": null,
+      "currentUserInfo": null,
+      "paths": null,
+      "ff": null,
+      "qt": null,
+      "isVisitor": true,
+      "openJobs": null,
+      "workHistory": null,
+      "similarJobs": null,
+      "sands": null,
+      "auth": null,
+      "applicants": null,
+      "connects": null,
+      "enterpriseJobAdditionalInfo": {},
+      "applicationContext": null,
+      "profileMatchServiceUid": null,
+      "hiredApplicantNames": null,
+      "seo": null,
+      "teamUid": null,
+      "proposalPermissions": null,
+      "jobSlug": null,
+      "prefillWith": null,
+      "isGroupOpportunity": false,
+      "workLocation": null,
+      "isPhoneVerified": false,
+      "errorResponse": null,
+      "isApplyBlocked": false,
+      "hasAiInterview": false,
+      "aiInterviewRoomId": null,
+      "aiInterviewLinkSent": false,
+      "aiInterviewStatus": null,
+      "aiInterviewJoinLimitReached": false
+    },
+    "topNav": {
+      "items": null,
+      "error": null,
+      "navigationRoute": [
+        "findWorkHome",
+        "applications"
+      ]
+    },
+    "oneTrustBanner": {
+      "jwtToken": "eyJraWQiOiJ1cHdvcmstMjAyNSIsInR5cCI6IkpXVCIsImFsZyI6IlJTMjU2In0.eyJzdWIiOiIxNTAxMTUyMDc2NTgxMTUwNzIwIiwiYXVkIjoib25ldHJ1c3QiLCJraWQiOiJ1cHdvcmstMjAyNSIsImlzcyI6ImF1dGgudXB3b3JrLmNvbSIsImV4cCI6MTc3MTAwNTkxOCwiaWF0IjoxNzcxMDAyMzE4fQ.Z549tbzX7WlI3RQUC2---oKYeJjswFbPgAankjfcersq38pSgx96l0mlmaOQwNI9qj8CUfrJOLPqKJOpJngdNSgb4ORKik6FxXvEX2a5MWn379OOsF1S5cBiOVorwwUcjwV3EteRoUpWSHML21Orh5YVpM24ysDy3drgoofU92sOpHzehMfdoEx2RTz0jMgpiYxc0O9SV8LVX637mhSRlIUOJgDQWrnXNM4nCP5rxWIMPXSxLP-OhncsU0BzOstH_tFDtzXAiX3Wrjywc9EvMRwRBiTOPaXR7S_ttPzPb14mRA71WinKOYiHJ8BeMZVM5JeggijgFTkVNicJEjtLnP3xbCxmJ9dzad32dT9FDudZF9bfDxQ6ctI7uri0CFcUd-4XNl37yjQonumY62B8oNWoBYU0Xe90qFyLwt6AZiZ8Sf93_TYYGimfOJ0OBTmjEiUfrzeLwJxwg2Mh9rldN3iEZl2a-ZsDQOPujldNIfQj7KYACyx8A7DBVBctsqSs3aAln22g7FdV1MWe_F0wRznA_o9-wrGoqaaLDy2JjMpIgPHm63TkHt0ZQLtr0RfRqf5tu6fkGme2F4fzoY4zVnupo4E4MJAQJG3M2JVxGG6ZOBMpwlr22KXj-zSAk9ihQB3RnoAw91ZZcyq5OoxGd-n5JijuBNOCdznNDbu5Jos",
+      "consentUserId": "1501152076581150720"
+    },
+    "sidebarNav": {
+      "isInitialized": true,
+      "isLoading": false,
+      "isEnabled": false,
+      "isOpen": false,
+      "activePaneId": null,
+      "isFullWidth": false,
+      "isInExperiment": false,
+      "isOptOut": false
+    },
+    "smf": {
+      "messages": {}
+    },
+    "profileHighlights": {
+      "portfolioItemsAvailable": [],
+      "portfolioPage": 0,
+      "portfolioTotalItems": 0,
+      "workHistoryItemsAvailable": [],
+      "workHistoryPage": 0,
+      "workHistorySorting": {
+        "sortBy": "NEWEST",
+        "sortOrder": "DESC"
+      },
+      "workHistoryTotalItems": 0,
+      "certificationsItemsAvailable": [],
+      "profileHighlights": [
+        {
+          "id": "40823308",
+          "type": "WORK_HISTORY",
+          "data": {
+            "contract": {
+              "id": "40823308",
+              "startDate": "2025-06-11T14:14:29.770Z",
+              "endDate": "2025-12-18T10:43:49.717Z",
+              "status": "CLOSED",
+              "clientTeamId": "1622600811018039297",
+              "title": "Shopify Liquid Custom Blocks Development",
+              "deliveryModel": "TALENT_MARKETPLACE",
+              "terms": {
+                "jobType": "FIXED",
+                "hourlyRate": null,
+                "fixedAmount": "100",
+                "isFP2": true
+              },
+              "closingReason": {
+                "id": "5377",
+                "name": "Project completed successfully",
+                "apiRef": "API_REAS_PROJECT_COMPLETED_SUCCESSFULLY"
+              },
+              "createDate": "2025-06-11T14:14:29.770Z",
+              "offTheNetwork": false
+            },
+            "contractAggregate": {
+              "totalCharge": "175",
+              "hours": "0",
+              "cost": "157.32",
+              "costTotal180": "157.32",
+              "costTotal30": "67.42",
+              "hoursTotal180": "0",
+              "hoursTotal30": "0",
+              "hoursTotal90": "0",
+              "totalChargeNoPending": "175",
+              "totalChargeSansBonus180": "175",
+              "totalHoursActual": "0"
+            },
+            "vendor": {
+              "vendorUserId": "1501152076581150720",
+              "consoleViewable": null,
+              "profileAccess": "public",
+              "hideAgencyEarnings": false,
+              "financialPrivacy": false,
+              "profileHidden": false
+            },
+            "feedback": {
+              "feedbackToFreelancer": {
+                "comment": "",
+                "score": 5,
+                "feedbackSuppressed": false,
+                "isPublic": true,
+                "commentPublic": true,
+                "response": null,
+                "scores": [
+                  {
+                    "label": "Skills",
+                    "score": 5
+                  },
+                  {
+                    "label": "Quality",
+                    "score": 5
+                  },
+                  {
+                    "label": "Availability",
+                    "score": 5
+                  },
+                  {
+                    "label": "Deadlines",
+                    "score": 5
+                  },
+                  {
+                    "label": "Communication",
+                    "score": 5
+                  },
+                  {
+                    "label": "Cooperation",
+                    "score": 5
+                  }
+                ]
+              },
+              "feedbackToClient": {
+                "comment": "",
+                "score": 5,
+                "commentPublic": true,
+                "isPublic": true,
+                "response": null
+              }
+            },
+            "opening": {
+              "id": "1932802914336744194",
+              "title": "Shopify Liquid Custom Blocks Development",
+              "visibility": "PRIVATE",
+              "segmentation": [],
+              "skills": [],
+              "vegaJobDetails": null
+            }
+          }
+        },
+        {
+          "id": "40496119",
+          "type": "WORK_HISTORY",
+          "data": {
+            "contract": {
+              "id": "40496119",
+              "startDate": "2025-05-05T07:22:51.836Z",
+              "endDate": "2025-05-05T09:57:59.790Z",
+              "status": "CLOSED",
+              "clientTeamId": "855123620208910336",
+              "title": "Urgent Help Needed: Resolve Shopify Inventory Issues with Gelato POD",
+              "deliveryModel": "TALENT_MARKETPLACE",
+              "terms": {
+                "jobType": "HOURLY",
+                "hourlyRate": "22",
+                "fixedAmount": null,
+                "isFP2": false
+              },
+              "closingReason": {
+                "id": "5377",
+                "name": "Project completed successfully",
+                "apiRef": "API_REAS_PROJECT_COMPLETED_SUCCESSFULLY"
+              },
+              "createDate": "2025-05-05T07:22:51.836Z",
+              "offTheNetwork": false
+            },
+            "contractAggregate": {
+              "totalCharge": "51.33",
+              "hours": "2.333333",
+              "cost": "46.15",
+              "costTotal180": "46.15",
+              "costTotal30": "46.15",
+              "hoursTotal180": "2.333333",
+              "hoursTotal30": "2.333333",
+              "hoursTotal90": "2.333333",
+              "totalChargeNoPending": "51.33",
+              "totalChargeSansBonus180": "54.29",
+              "totalHoursActual": "2.47"
+            },
+            "vendor": {
+              "vendorUserId": "1501152076581150720",
+              "consoleViewable": null,
+              "profileAccess": "public",
+              "hideAgencyEarnings": false,
+              "financialPrivacy": false,
+              "profileHidden": false
+            },
+            "feedback": {
+              "feedbackToFreelancer": {
+                "comment": "Fast response, great service skills. Worked out the problem professionally and in good cooperation.\nRecommended.",
+                "score": 5,
+                "feedbackSuppressed": false,
+                "isPublic": true,
+                "commentPublic": true,
+                "response": "Thank you so much!!",
+                "scores": [
+                  {
+                    "label": "Skills",
+                    "score": 5
+                  },
+                  {
+                    "label": "Quality",
+                    "score": 5
+                  },
+                  {
+                    "label": "Availability",
+                    "score": 5
+                  },
+                  {
+                    "label": "Deadlines",
+                    "score": 5
+                  },
+                  {
+                    "label": "Communication",
+                    "score": 5
+                  },
+                  {
+                    "label": "Cooperation",
+                    "score": 5
+                  }
+                ]
+              },
+              "feedbackToClient": {
+                "comment": "",
+                "score": 5,
+                "commentPublic": true,
+                "isPublic": true,
+                "response": null
+              }
+            },
+            "opening": {
+              "id": "1919151489471542722",
+              "title": "Urgent Help Needed: Resolve Shopify Inventory Issues with Gelato POD",
+              "visibility": "INDEX",
+              "segmentation": [
+                {
+                  "name": "EMPLOYMENT_PROJECT",
+                  "label": "One-time project",
+                  "type": "EMPLOYMENT"
+                }
+              ],
+              "skills": [
+                {
+                  "id": "1031626779570716672",
+                  "label": "Shopify"
+                },
+                {
+                  "id": "1031626795211276288",
+                  "label": "Web Development"
+                },
+                {
+                  "id": "1031626749396893696",
+                  "label": "Inventory Management"
+                },
+                {
+                  "id": "1031626796331155456",
+                  "label": "WooCommerce"
+                },
+                {
+                  "id": "1052162208999198724",
+                  "label": "WordPress"
+                }
+              ],
+              "vegaJobDetails": {
+                "opening": {
+                  "jobDescription": "URGENT !\n\nWe are seeking an experienced Shopify expert to assist with an urgent issue regarding our inventory display. Our store is currently showing products as 'sold out' when they should be available, particularly for our Gelato print-on-demand items aimed at the USA market. The ideal candidate will have a strong understanding of Shopify's inventory management system and experience with Gelato integration. Please apply only if you can start immediately and have a proven track record in resolving similar issues."
+                },
+                "buyer": {
+                  "company": {
+                    "contractDate": "2017-04-20T00:00:00.000Z"
+                  },
+                  "location": {
+                    "country": "Netherlands",
+                    "city": "amsterdam",
+                    "state": ""
+                  },
+                  "stats": {
+                    "feedbackCount": 7,
+                    "hoursCount": 81.5,
+                    "totalAssignments": 8,
+                    "score": 5,
+                    "totalJobsWithHires": 8,
+                    "totalCharges": {
+                      "rawValue": "1512.8",
+                      "currency": "USD",
+                      "displayValue": "1512.8"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "1514215931827015680",
+          "type": "PORTFOLIO_PROJECT",
+          "data": {
+            "id": "1514215931827015680",
+            "title": "Gray Matters NYC",
+            "description": "Website was built using Shopify followed by a custom theme design.",
+            "thumbnail": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/8c82d6e5-4d39-4816-b8fa-cc72cf7c41c9",
+            "thumbnailOriginal": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/060e9b5b-cd2d-4f23-9758-2dc33c9eb91c",
+            "projectUrl": "https://graymattersnyc.com",
+            "attachments": [
+              {
+                "id": "1514215931827015681",
+                "link": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/060e9b5b-cd2d-4f23-9758-2dc33c9eb91c",
+                "type": "image",
+                "imageMiddle": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/e57e2a9c-cfa8-4711-acf0-363014c37218",
+                "fileName": "Screenshot from 2022-04-13 17-38-20.png",
+                "fileSize": 1289603,
+                "rank": 1
+              },
+              {
+                "id": "1514215931827015682",
+                "link": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/b3ff779e-9962-40fd-bc36-9d34d371adbb",
+                "type": "image",
+                "imageMiddle": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/5cc0e061-e48c-4d86-bc9e-31cdbf62188d",
+                "fileName": "Screenshot from 2022-04-13 15-36-42.png",
+                "fileSize": 367525,
+                "rank": 2
+              },
+              {
+                "id": "1514215931827015683",
+                "link": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/dd0c75cf-bd4f-4ce4-b958-d88022a7699c",
+                "type": "image",
+                "imageMiddle": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/acad3985-d276-483e-a1c1-04732b8f97cd",
+                "fileName": "Screenshot from 2022-04-13 15-37-10.png",
+                "fileSize": 513601,
+                "rank": 3
+              },
+              {
+                "id": "1514215931827015684",
+                "link": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/760a1dc9-fbe4-4d9b-a9c7-e957ba8bb8f9",
+                "type": "image",
+                "imageMiddle": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/b5c874ad-f84b-43b4-ba63-be918b446356",
+                "fileName": "Screenshot from 2022-04-13 15-37-28.png",
+                "fileSize": 28723,
+                "rank": 4
+              },
+              {
+                "id": "1514215931827015685",
+                "link": null,
+                "type": "video",
+                "imageMiddle": null,
+                "fileName": null,
+                "fileSize": 0,
+                "rank": 5
+              }
+            ],
+            "tags": [
+              {
+                "skill": {
+                  "id": "1031626795211276288",
+                  "preferredLabel": "Web Development",
+                  "prettyName": null,
+                  "type": [
+                    "SKILL"
+                  ]
+                }
+              },
+              {
+                "skill": {
+                  "id": "1031626795181916160",
+                  "preferredLabel": "Web Design",
+                  "prettyName": null,
+                  "type": [
+                    "SKILL"
+                  ]
+                }
+              },
+              {
+                "skill": {
+                  "id": "1031626779570716672",
+                  "preferredLabel": "Shopify",
+                  "prettyName": null,
+                  "type": [
+                    "SKILL"
+                  ]
+                }
+              },
+              {
+                "skill": {
+                  "id": "996364628025274383",
+                  "preferredLabel": "JavaScript",
+                  "prettyName": null,
+                  "type": [
+                    "SKILL"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "1919176835246383104",
+          "type": "PORTFOLIO_PROJECT",
+          "data": {
+            "id": "1919176835246383104",
+            "title": "Merkbart",
+            "description": "MerBart is a Norwegian sticker brand that needed more than a simple redesign. Their website was struggling with slow performance, a clunky user experience, and serious technical limitations around order management — especially with large, customized orders involving user-uploaded logos.",
+            "thumbnail": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/f1a2092a-6684-4dab-bf77-1f2e005f0e00",
+            "thumbnailOriginal": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/3d50e44a-f500-417d-9d3e-ffa1bbe88b2b",
+            "projectUrl": null,
+            "attachments": [
+              {
+                "id": "1919176835246383105",
+                "link": null,
+                "type": "text",
+                "imageMiddle": null,
+                "fileName": null,
+                "fileSize": 0,
+                "rank": 1
+              },
+              {
+                "id": "1919176416642650112",
+                "link": "https://merkbart.no/",
+                "type": "embeddedLink",
+                "imageMiddle": null,
+                "fileName": null,
+                "fileSize": 0,
+                "rank": 2
+              },
+              {
+                "id": "1919176835246383106",
+                "link": null,
+                "type": "text",
+                "imageMiddle": null,
+                "fileName": null,
+                "fileSize": 0,
+                "rank": 3
+              },
+              {
+                "id": "1919176835246383107",
+                "link": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/97e70b7b-dc94-4178-ba34-289cb3933099",
+                "type": "image",
+                "imageMiddle": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/11da8e20-81d3-4016-8b3f-805a6fa3141a",
+                "fileName": "Screenshot from 2025-05-05 04-43-56.png",
+                "fileSize": 775833,
+                "rank": 4
+              },
+              {
+                "id": "1919176835246383108",
+                "link": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/2b133a01-8914-43e2-b555-1f90fb3bfbf1",
+                "type": "image",
+                "imageMiddle": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/7a1c1a87-09b8-4608-922c-588748dbd2c3",
+                "fileName": "Homepage-after.jpg",
+                "fileSize": 2081353,
+                "rank": 5
+              },
+              {
+                "id": "1919176835246383109",
+                "link": null,
+                "type": "text",
+                "imageMiddle": null,
+                "fileName": null,
+                "fileSize": 0,
+                "rank": 6
+              },
+              {
+                "id": "1919176835246383110",
+                "link": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/fd806aa0-686b-4528-ac23-d1e72dacfc28",
+                "type": "image",
+                "imageMiddle": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/ca4dc7de-1898-4019-9235-402650df29c7",
+                "fileName": "product-page-before.jpg",
+                "fileSize": 728563,
+                "rank": 7
+              },
+              {
+                "id": "1919176835246383111",
+                "link": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/593de366-d26d-4870-96e0-02a61b4daab6",
+                "type": "image",
+                "imageMiddle": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/405fc84c-2a2a-4a3e-9eb5-fe0c17ba95c8",
+                "fileName": "product-page-after.jpg",
+                "fileSize": 1698411,
+                "rank": 8
+              },
+              {
+                "id": "1919176835246383112",
+                "link": null,
+                "type": "text",
+                "imageMiddle": null,
+                "fileName": null,
+                "fileSize": 0,
+                "rank": 9
+              },
+              {
+                "id": "1919176835246383113",
+                "link": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/ee13e717-f005-41bd-aeb3-5bf135e624cc",
+                "type": "image",
+                "imageMiddle": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/e3202036-f801-443e-9a72-04d7fb6fe8ec",
+                "fileName": "category-page-before.jpg",
+                "fileSize": 788054,
+                "rank": 10
+              },
+              {
+                "id": "1919176835246383114",
+                "link": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/c18d236c-7897-458b-bd12-7152c9e8296d",
+                "type": "image",
+                "imageMiddle": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/92c88e1a-ea17-4587-917d-3160948064fe",
+                "fileName": "Product-page-after.jpg",
+                "fileSize": 491339,
+                "rank": 11
+              },
+              {
+                "id": "1919176835246383115",
+                "link": null,
+                "type": "text",
+                "imageMiddle": null,
+                "fileName": null,
+                "fileSize": 0,
+                "rank": 12
+              },
+              {
+                "id": "1919176835246383116",
+                "link": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/b66eb345-4af6-43da-857d-193bbfe42a98",
+                "type": "image",
+                "imageMiddle": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/d7e28bfb-a963-4916-b571-ba38bbefe2a9",
+                "fileName": "contact-before.png",
+                "fileSize": 116738,
+                "rank": 13
+              },
+              {
+                "id": "1919176835246383117",
+                "link": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/5d9bec7b-66ab-45bf-a642-ad7955e8d3ef",
+                "type": "image",
+                "imageMiddle": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/ae69daa0-0b28-4b65-a6a4-5cd9bfd8eb7e",
+                "fileName": "contact-after.png",
+                "fileSize": 174228,
+                "rank": 14
+              },
+              {
+                "id": "1919176835246383118",
+                "link": null,
+                "type": "text",
+                "imageMiddle": null,
+                "fileName": null,
+                "fileSize": 0,
+                "rank": 15
+              },
+              {
+                "id": "1919176835246383119",
+                "link": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/01153cbd-3536-4fd8-95ef-0ef57c7e1a37",
+                "type": "image",
+                "imageMiddle": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/3a36e95f-8be1-4973-9def-5f5f7d514fae",
+                "fileName": "FAQs.png",
+                "fileSize": 150292,
+                "rank": 16
+              },
+              {
+                "id": "1919176835246383120",
+                "link": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/6f67c327-71ab-4fac-8318-44a8f9abb13e",
+                "type": "image",
+                "imageMiddle": "/att/download/portfolio/persons/uid/1501152076581150720/profile/projects/files/1c630a92-b756-452f-a643-3e7be92d44de",
+                "fileName": "FAQs-after.png",
+                "fileSize": 199293,
+                "rank": 17
+              }
+            ],
+            "tags": [
+              {
+                "skill": {
+                  "id": "1052162208999198724",
+                  "preferredLabel": "WordPress",
+                  "prettyName": null,
+                  "type": [
+                    "DELIVERABLE_DESCRIPTOR",
+                    "SKILL"
+                  ]
+                }
+              },
+              {
+                "skill": {
+                  "id": "1204836479405244416",
+                  "preferredLabel": "Theme Customization",
+                  "prettyName": null,
+                  "type": [
+                    "SKILL"
+                  ]
+                }
+              },
+              {
+                "skill": {
+                  "id": "1031626796331155456",
+                  "preferredLabel": "WooCommerce",
+                  "prettyName": null,
+                  "type": [
+                    "SKILL"
+                  ]
+                }
+              },
+              {
+                "skill": {
+                  "id": "1484275077077454848",
+                  "preferredLabel": "Ecommerce",
+                  "prettyName": null,
+                  "type": [
+                    "SKILL"
+                  ]
+                }
+              },
+              {
+                "skill": {
+                  "id": "1110580660648005632",
+                  "preferredLabel": "Plugin Development",
+                  "prettyName": null,
+                  "type": [
+                    "SKILL",
+                    "DELIVERABLE"
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "profileHighlightsDraft": [],
+      "isLoading": false
+    },
+    "pib": {
+      "fetchingState": "initial",
+      "freelancerProfileUrl": "/freelancers",
+      "freelancerProfile": null,
+      "context": {
+        "isFreelancer": false,
+        "isAgency": false,
+        "hasAgencies": false,
+        "currentAgencyName": null
+      },
+      "availability": {
+        "capacity": null
+      },
+      "visibility": null,
+      "personUid": null,
+      "active": false,
+      "config": {
+        "billingType": null,
+        "billingOrgId": null
+      },
+      "currentPrice": -1,
+      "maxPrice": -1,
+      "consumedConnectFraction": null,
+      "eligible": false,
+      "availableConnects": -1,
+      "availableAgencyConnects": null,
+      "isViewedRecentlyFetching": false,
+      "isViewedRecentlyFetched": false,
+      "isViewedRecentlyFailed": false,
+      "isViewedRecently": null,
+      "isUserSuspended": false,
+      "freelancerAgencies": null,
+      "freelancerDefaultAgency": null,
+      "boostedAgencyProfileFeatureEnabled": null,
+      "status": "",
+      "statusReason": "",
+      "connectsPaymentsBalances": {
+        "connectsBalance": null,
+        "adCreditsBalance": null,
+        "totalBalance": null
+      },
+      "connectsPaymentsBalancesLoading": false,
+      "connectsPaymentsBalancesError": false,
+      "routeModalHandled": false
+    },
+    "forter": {
+      "core": true,
+      "token": "7d2aac2124e9437d84ab53427b20cad5_1771002320712_1167_UDF43b_23ck_bbd8/ycIRFw=-1593-v2_tt"
+    }
+  },
+  "serverRendered": true,
+  "routePath": "/2022320971109662721",
+  "config": {
+    "designSystem": "air-3",
+    "containerQueries": true,
+    "_app": {
+      "basePath": "/nx/proposals/",
+      "assetsPath": "/",
+      "cdnURL": "https://www.upwork.com/static/assets/FreelancerProposalsManagerNuxt/"
+    }
+  },
+  "isCacheable": false,
+  "__i18n": {
+    "langs": {}
+  },
+  "microAppUtilsOverrides": {
+    "userNavOverrides": {},
+    "userSkinnyNavOverrides": {},
+    "visitorNavSkinnyOverrides": {},
+    "ngSidebarNavOverrides": {},
+    "ngSidebarNavSkinnyOverrides": {}
+  }
+}
